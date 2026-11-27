@@ -1,0 +1,1150 @@
+<!DOCTYPE html><html lang="ja"><head><style>html,body{margin:0;padding:0;overflow-x:hidden}#grid{width:1240px!important;max-width:100%;margin:0 auto}#grid .grid-item-wrap{width:248px!important}</style><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="p:domain_verify" content="b845be09b5d375ad7db4df2ac2d0e0d8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="google-site-verification" content="YPqqEBNAlUrB__Y9Z6lUWZCANTr5gua_dYF0RACt78A"><style>* {font-family: "Poppins", sans-serif; }</style><style>html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100% }
+* { border:0; padding:0; margin:0; box-sizing:border-box; font-size:12px; }
+body { background-color: transparent; padding-bottom:20px; font-size: 14px; line-height: 1.42857143; margin:0; }
+a:active, a:hover { outline: 0; }
+a, a:visited, a:hover { text-decoration:none; color:#282828; }
+.space-left { margin-left:7px; }
+
+.half { width:50%; float:left; clear:none; }
+.clearfix:after { content: " "; visibility: hidden; display: block; height: 0; clear: both; }
+.metadata { margin-bottom:5px; }
+.metadata .small { font-size:11px; color:#a3a3a3; }
+.metadata .value { font-size:13px; }
+.align-right { text-align:right; }
+.pre-wrap { white-space: pre-wrap; }
+.text-large { font-size:24px; vertical-align:middle; }
+.main-text { font-size:14px; line-height:19px; }
+.action { cursor:pointer; }
+
+.truncate { height: 250px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.summary, .review-dist-content { color:#282828; }
+.summary-text { display:inline-block; font-size:16px; vertical-align:middle; }
+
+#grid { margin:0 auto; padding:0 0 20px; }
+
+.lx-btn { border:solid 1px #282828; color:#282828; background:transparent; }
+.lx-primary {
+	border-radius:2px;
+	transition-property: background, color;
+	transition-duration: 0.2s;
+	transition-timing-function: ease-in-out;
+}
+
+.close-btn { position:absolute;top:10px;right:10px;line-height:30px;text-align:right;font-size:30px;cursor:pointer; }
+@media (min-width: 645px) { 
+	.close-btn { top: -15px; right: 25px }
+	.no-img .main .close-btn { top:-25px; right:12px; }
+}
+</style><style>.grid-item .block.time { color:#73777B; font-size:11px; padding:5px 10px 0; height:20px; }
+
+#grid .grid-item-wrap { width:100%; float:left; }
+#grid .grid-item .star { font-size:14px; }
+#grid .grid-item .box { padding-top:10px; padding-bottom:10px; }
+#grid .grid-item .box.item-img { padding: 0 }
+
+.grid-item { margin:7px; background-color:#F0F0F0; overflow:hidden; color: #000000; }
+.grid-item .item-img { position:relative; }
+.grid-item .item-img img { display:block; width:100%; max-width:100%; margin:0 auto; position:relative; }
+.grid-item .star { font-size:18px; }
+.grid-item .block { padding:10px 10px 0; }
+.grid-item .block.rating { height: 27px; }
+.grid-item .block.title { padding:0 10px 0; font-weight:bold; font-size:16px; display: flex; align-items: center; flex-wrap: wrap; gap: 0 8px }
+.grid-item .owner { margin-top:4px; font-weight: normal; display: flex; align-items: center; }
+
+.grid-item .translation-disclaimer-container { display:flex; flex-direction:column; padding: 0 10px; margin-top:10px}
+.grid-item .translation-disclaimer-text-container {color:#73777B; font-size: 11px; font-style: normal; font-weight: 400; line-height: normal}
+.grid-item .translation-disclaimer-text-container a {color:#73777B; font-size: 11px; font-style: normal; font-weight: 400; line-height: normal;text-decoration-line: underline;cursor:pointer}
+
+.grid-item .product-thumbnail-container { 
+	display: flex;
+	flex-direction: column;
+	margin-top: 10px;
+	gap: 8px;
+	padding-bottom: 0px !important; 
+
+	@media (min-width: 600px) {
+		flex-direction: row;
+		gap: 12px;
+	}
+}
+
+.grid-item .product-thumbnail-wrapper { display: flex; flex-direction: column; }
+.grid-item .product-thumbnail-purchased-item { color:  #000000; font-size: 11px; font-weight: 600; line-height: 16px; }
+.grid-item .product-thumbnail-product-name { color: #000000; font-size: 12px; font-weight: 400; line-height: normal; }
+.grid-item .product-thumbnail-quote { text-decoration: underline; color: #73777B; font-size: 14px; font-weight: 400; line-height: normal; }
+.grid-item .product-thumbnail-product-image { border-radius: 4px; }
+
+#grid .item-reply { color: #73777B; background-color: rgba(224, 224, 224, 0.7); border-top: solid 1px #c3c3c3; }
+.reply-text {font-size:12px;}
+
+.cell img { float:left; max-width:20%; max-height:100px; margin-right:5%; }
+.cell .desc { float:left; width:75%; }
+.price { font-size:14px; color:#282828; }
+.discount { font-size:14px; color:#008000; font-weight:bold; margin-left:7px; }
+
+.product { min-height:81px; }
+.product .desc .name { text-transform: uppercase; font-size:18px; font-weight: bold; }
+
+@media (max-width:480px) { #grid.grid-col-1 .grid-item-wrap { width:100%; } }
+@media (min-width:320px) { #grid .grid-item-wrap { width:50%; } }
+@media (min-width:480px) { #grid .grid-item-wrap { width:33.3333333333333%; } }
+@media (min-width:920px) { #grid .grid-item-wrap { width:25%; } }
+</style><style>.grid-wrap { min-height: 335px; }
+@media (max-width: 600px) { .grid-wrap { min-height: 315px; } } /* Widget header breaking point */
+</style><style>.social { text-align: right; padding:0; position: absolute; top: 20px;right:20px  }
+.social a { border-radius: 50%; width:30px; height:30px; text-align:center; background:#aaa; padding:3px 0 0 0; color:#fff; font-size:18px; }
+.social a + a { margin:0 0 0 10px; }
+.social a i { color:#fff; }
+.social a:hover, .social a:focus { background:#282828; }
+</style><title>レビュー</title><meta name="robots" content="noindex, nofollow"><style>.item-img {
+  position: relative;
+}
+
+.item-img .multi-photo-badge {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  border-radius: 90px;
+  opacity: 0.8;
+  background: #FFF;
+  display: flex;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1;
+  padding: 4px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  pointer-events: none;
+  color: #000;
+}
+
+.item-img .multi-photo-badge svg {
+  width: 20px;
+  height: 20px;
+}
+
+.item-img {
+  gap: 8px;
+}
+
+.item-img.item-img-grid {
+  flex-wrap: wrap;
+}
+
+.image-aspect-ratio-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.grid-item .item-img .image-aspect-ratio-wrapper img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.01);
+}
+
+.image-aspect-ratio {
+  width: 100%;
+}</style><style>.reviews-widget-font-size-small.list .grid-item, .reviews-widget-font-size-medium.list .grid-item, .reviews-widget-font-size-large.list .grid-item {
+	 padding: 16px;
+}
+ .reviews-widget-font-size-small .grid-item .time, .reviews-widget-font-size-medium .grid-item .time, .reviews-widget-font-size-large .grid-item .time {
+	 height: unset;
+}
+ .reviews-widget-font-size-small:not(.list) #grid .grid-item-wrap > .grid-item > .main, .reviews-widget-font-size-medium:not(.list) #grid .grid-item-wrap > .grid-item > .main, .reviews-widget-font-size-large:not(.list) #grid .grid-item-wrap > .grid-item > .main {
+	 padding: 16px;
+}
+ .reviews-widget-font-size-small #grid .grid-item .box, .reviews-widget-font-size-medium #grid .grid-item .box, .reviews-widget-font-size-large #grid .grid-item .box {
+	 padding-top: 0;
+	 padding-bottom: 0;
+}
+ .reviews-widget-font-size-small .grid-item .block, .reviews-widget-font-size-medium .grid-item .block, .reviews-widget-font-size-large .grid-item .block {
+	 padding: 0;
+}
+ .reviews-widget-font-size-small .grid-item .block.title, .reviews-widget-font-size-medium .grid-item .block.title, .reviews-widget-font-size-large .grid-item .block.title {
+	 padding: 0;
+}
+ .reviews-widget-font-size-small .grid-item .block.title .verified-badge-and-text, .reviews-widget-font-size-medium .grid-item .block.title .verified-badge-and-text, .reviews-widget-font-size-large .grid-item .block.title .verified-badge-and-text {
+	 display: inline-flex;
+	 align-items: center;
+}
+ .reviews-widget-font-size-small.list:not(.large-thumbnails) #grid .grid-item-wrap.has-img .grid-item .item-img, .reviews-widget-font-size-medium.list:not(.large-thumbnails) #grid .grid-item-wrap.has-img .grid-item .item-img, .reviews-widget-font-size-large.list:not(.large-thumbnails) #grid .grid-item-wrap.has-img .grid-item .item-img {
+	 margin-top: 12px;
+}
+ .reviews-widget-font-size-small.list #grid .grid-item-wrap .product-box, .reviews-widget-font-size-medium.list #grid .grid-item-wrap .product-box, .reviews-widget-font-size-large.list #grid .grid-item-wrap .product-box {
+	 margin-top: 12px;
+	 padding-top: 12px;
+}
+ .reviews-widget-font-size-small.list .grid-item .title, .reviews-widget-font-size-medium.list .grid-item .title, .reviews-widget-font-size-large.list .grid-item .title {
+	 flex-wrap: wrap;
+	 gap: 4px 8px;
+}
+ .reviews-widget-font-size-small.list .grid-item .title .loox-icon.loox-verified-badge, .reviews-widget-font-size-medium.list .grid-item .title .loox-icon.loox-verified-badge, .reviews-widget-font-size-large.list .grid-item .title .loox-icon.loox-verified-badge {
+	 margin: 0 !important;
+}
+ .reviews-widget-font-size-small.list .grid-item .title .sample-review-name-banner, .reviews-widget-font-size-medium.list .grid-item .title .sample-review-name-banner, .reviews-widget-font-size-large.list .grid-item .title .sample-review-name-banner {
+	 margin: 0 !important;
+}
+ .reviews-widget-font-size-small .sample-top-label, .reviews-widget-font-size-medium .sample-top-label, .reviews-widget-font-size-large .sample-top-label {
+	 display: none !important;
+}
+ .reviews-widget-font-size-small #grid .product-box, .reviews-widget-font-size-medium #grid .product-box, .reviews-widget-font-size-large #grid .product-box {
+	 min-height: 50px;
+}
+ .reviews-widget-font-size-small #grid .grid-item .box.item-img, .reviews-widget-font-size-medium #grid .grid-item .box.item-img, .reviews-widget-font-size-large #grid .grid-item .box.item-img {
+	 padding: 0;
+	 position: relative;
+}
+ .reviews-widget-font-size-small .grid-item .translation-disclaimer-container, .reviews-widget-font-size-medium .grid-item .translation-disclaimer-container, .reviews-widget-font-size-large .grid-item .translation-disclaimer-container {
+	 margin-top: 4px;
+	 padding: 0;
+}
+ .reviews-widget-font-size-small #grid .grid-item .box.item-reply, .reviews-widget-font-size-medium #grid .grid-item .box.item-reply, .reviews-widget-font-size-large #grid .grid-item .box.item-reply {
+	 padding: 12px 0 0 0;
+	 margin-top: 12px;
+}
+ .reviews-widget-font-size-small #grid .item-reply .item-reply-title, .reviews-widget-font-size-medium #grid .item-reply .item-reply-title, .reviews-widget-font-size-large #grid .item-reply .item-reply-title {
+	 padding: 0;
+	 margin-bottom: 4px;
+}
+ .reviews-widget-font-size-small #grid .block.product-box, .reviews-widget-font-size-medium #grid .block.product-box, .reviews-widget-font-size-large #grid .block.product-box {
+	 padding-top: 12px;
+	 margin-top: 12px;
+	 min-height: unset;
+}
+ .reviews-widget-font-size-small #grid .item-reply, .reviews-widget-font-size-medium #grid .item-reply, .reviews-widget-font-size-large #grid .item-reply {
+	 padding-top: 12px;
+	 margin-top: 12px;
+}
+ .reviews-widget-font-size-small .block.product-box .name.name-with-img, .reviews-widget-font-size-medium .block.product-box .name.name-with-img, .reviews-widget-font-size-large .block.product-box .name.name-with-img {
+	 padding-left: 68px;
+}
+ .reviews-widget-font-size-small .block.product-box img, .reviews-widget-font-size-medium .block.product-box img, .reviews-widget-font-size-large .block.product-box img {
+	 width: 56px;
+	 height: 56px;
+}
+ .reviews-widget-font-size-small .grid-item .text-block, .reviews-widget-font-size-medium .grid-item .text-block, .reviews-widget-font-size-large .grid-item .text-block {
+	 padding-top: 0;
+}
+ .reviews-widget-font-size-small .grid-item .title {
+	 font-size: 14px;
+	 line-height: 20px;
+}
+ .reviews-widget-font-size-small .grid-item .title span {
+	 font-size: 12px !important;
+	 line-height: 16px !important;
+}
+ .reviews-widget-font-size-small .grid-item .title svg {
+	 display: block;
+	 width: 14px !important;
+	 height: 14px !important;
+}
+ .reviews-widget-font-size-small .grid-item .time {
+	 font-size: 11px;
+	 line-height: 16px;
+	 padding: 4px 0 0;
+	 height: auto;
+}
+ .reviews-widget-font-size-small .grid-item .stars {
+	 padding: 12px 0 8px;
+	 height: unset;
+	 line-height: 0;
+}
+ .reviews-widget-font-size-small .grid-item .stars ul li {
+	 display: flex;
+}
+ .reviews-widget-font-size-small .grid-item .stars ul li svg {
+	 display: block;
+	 width: 12px !important;
+	 height: 12px !important;
+	 line-height: 0;
+}
+ .reviews-widget-font-size-small .main-text {
+	 font-size: 14px;
+	 line-height: 20px;
+}
+ .reviews-widget-font-size-small .grid-item .translation-disclaimer-text-container, .reviews-widget-font-size-small .grid-item .translation-disclaimer-text-container a {
+	 font-size: 11px;
+	 line-height: 16px;
+}
+ .reviews-widget-font-size-small #grid .item-reply .item-reply-title, .reviews-widget-font-size-small #grid .item-reply .item-reply-title strong {
+	 font-size: 14px;
+	 line-height: 20px;
+	 font-weight: 400;
+}
+ .reviews-widget-font-size-small .main-text.reply-text {
+	 font-size: 11px;
+	 line-height: 16px;
+}
+ .reviews-widget-font-size-small #grid .block.product-box {
+	 padding-top: 12px;
+	 margin-top: 12px;
+	 min-height: unset;
+}
+ .reviews-widget-font-size-small .product-box .name {
+	 font-size: 11px;
+	 line-height: 16px;
+}
+ .reviews-widget-font-size-small .sample-img-label {
+	 padding: 6px;
+	 font-size: 12px;
+	 font-weight: 600;
+	 line-height: normal;
+}
+ .reviews-widget-font-size-small .grid-item .product-thumbnail-purchased-item {
+	 font-size: 11px;
+	 font-weight: 600;
+	 line-height: 16px;
+}
+ .reviews-widget-font-size-small .grid-item .product-thumbnail-product-name {
+	 font-size: 14px;
+	 font-weight: 400;
+	 line-height: 20px;
+}
+ .reviews-widget-font-size-small .grid-item .product-thumbnail-quote {
+	 font-size: 14px;
+	 font-weight: 400;
+	 line-height: 20px;
+	/* 142.857% */
+	 text-decoration-line: underline;
+	 text-decoration-style: solid;
+	 text-decoration-skip-ink: none;
+	 text-decoration-thickness: auto;
+	 text-underline-offset: auto;
+	 text-underline-position: from-font;
+}
+ .reviews-widget-font-size-small .sample-review-name-banner {
+	 font-size: 11px !important;
+	 font-weight: 400 !important;
+	 line-height: 16px !important;
+	 padding: 2px 4px !important;
+	 border-radius: 4px;
+	 opacity: 0.8;
+	 background: #000 !important;
+	 color: #fff !important;
+	 white-space: nowrap;
+}
+ .reviews-widget-font-size-small .grid-item .incentivized-badge-container {
+	 font-size: 10px !important;
+}
+ .reviews-widget-font-size-small .grid-item .incentivized-badge-container > span {
+	 font-size: 10px !important;
+}
+ .reviews-widget-font-size-small .grid-item .incentivized-badge-container > svg {
+	 width: 12px !important;
+	 height: 12px !important;
+}
+ .reviews-widget-font-size-medium:not(.list) #grid .grid-item-wrap {
+	 width: 100%;
+}
+ @media screen and (min-width: 420px) {
+	 .reviews-widget-font-size-medium:not(.list) #grid .grid-item-wrap {
+		 width: 50%;
+	}
+}
+ @media screen and (min-width: 650px) {
+	 .reviews-widget-font-size-medium:not(.list) #grid .grid-item-wrap {
+		 width: 33.3333333333%;
+	}
+}
+ @media screen and (min-width: 1150px) {
+	 .reviews-widget-font-size-medium:not(.list) #grid .grid-item-wrap {
+		 width: 25%;
+	}
+}
+ @media screen and (min-width: 1380px) {
+	 .reviews-widget-font-size-medium:not(.list) #grid .grid-item-wrap {
+		 width: 20%;
+	}
+}
+ .reviews-widget-font-size-medium .grid-item .title {
+	 font-size: 16px;
+	 line-height: 24px;
+}
+ .reviews-widget-font-size-medium .grid-item .title span {
+	 font-size: 12px !important;
+	 line-height: 16px !important;
+}
+ .reviews-widget-font-size-medium .grid-item .title svg {
+	 display: block;
+	 width: 14px !important;
+	 height: 14px !important;
+}
+ .reviews-widget-font-size-medium .sample-img-label {
+	 padding: 6px;
+	 font-size: 14px;
+	 font-weight: 600;
+	 line-height: normal;
+}
+ .reviews-widget-font-size-medium .sample-review-name-banner {
+	 font-size: 11px !important;
+	 font-weight: 400 !important;
+	 line-height: 16px !important;
+	 padding: 2px 4px !important;
+	 border-radius: 4px;
+	 opacity: 0.8;
+	 background: #000 !important;
+	 color: #fff !important;
+	 white-space: nowrap;
+}
+ .reviews-widget-font-size-medium .grid-item .block.title svg {
+	 width: 14px !important;
+	 height: 14px !important;
+}
+ .reviews-widget-font-size-medium .grid-item .block.title span {
+	 font-size: 12px !important;
+	 line-height: 16px !important;
+}
+ .reviews-widget-font-size-medium .grid-item .time {
+	 font-size: 11px;
+	 font-weight: 400;
+	 line-height: 16px;
+	 padding: 4px 0 0;
+}
+ .reviews-widget-font-size-medium .grid-item .stars {
+	 padding: 12px 0 8px;
+	 height: unset;
+	 line-height: 0;
+}
+ .reviews-widget-font-size-medium .grid-item .stars ul li {
+	 display: flex;
+}
+ .reviews-widget-font-size-medium .grid-item .stars ul li svg {
+	 display: block;
+	 width: 12px !important;
+	 height: 12px !important;
+	 line-height: 0;
+}
+ .reviews-widget-font-size-medium .main-text {
+	 font-size: 16px;
+	 font-weight: 400;
+	 line-height: 24px;
+}
+ .reviews-widget-font-size-medium .grid-item .translation-disclaimer-text-container, .reviews-widget-font-size-medium .grid-item .translation-disclaimer-text-container a {
+	 font-size: 11px;
+	 line-height: 16px;
+}
+ .reviews-widget-font-size-medium #grid .item-reply .item-reply-title, .reviews-widget-font-size-medium #grid .item-reply .item-reply-title strong {
+	 font-size: 16px;
+	 font-weight: 400;
+	 line-height: 24px;
+}
+ .reviews-widget-font-size-medium .main-text.reply-text {
+	 font-size: 11px;
+	 font-weight: 400;
+	 line-height: 16px;
+}
+ .reviews-widget-font-size-medium .product-box .name {
+	 font-size: 11px;
+	 font-weight: 400;
+	 line-height: 16px;
+}
+ @media screen and (min-width: 1150px) {
+	 .reviews-widget-font-size-medium .product-box .name #grid .grid-item-wrap {
+		 width: 25%;
+	}
+}
+ .reviews-widget-font-size-medium .grid-item .product-thumbnail-purchased-item {
+	 font-size: 11px;
+	 font-weight: 600;
+	 line-height: 16px;
+}
+ .reviews-widget-font-size-medium .grid-item .product-thumbnail-product-name {
+	 font-size: 16px;
+	 font-weight: 400;
+	 line-height: 24px;
+}
+ .reviews-widget-font-size-medium .grid-item .product-thumbnail-quote {
+	 font-size: 16px;
+	 font-weight: 400;
+	 line-height: 24px;
+	 text-decoration-line: underline;
+	 text-decoration-style: solid;
+	 text-decoration-skip-ink: none;
+	 text-decoration-thickness: auto;
+	 text-underline-offset: auto;
+	 text-underline-position: from-font;
+}
+ .reviews-widget-font-size-medium .grid-item .incentivized-badge-container {
+	 font-size: 11px !important;
+}
+ .reviews-widget-font-size-medium .grid-item .incentivized-badge-container > span {
+	 font-size: 11px !important;
+}
+ .reviews-widget-font-size-medium .grid-item .incentivized-badge-container > svg {
+	 width: 12px !important;
+	 height: 12px !important;
+}
+ .reviews-widget-font-size-large:not(.list) #grid .grid-item-wrap {
+	 width: 100%;
+}
+ @media screen and (min-width: 520px) {
+	 .reviews-widget-font-size-large:not(.list) #grid .grid-item-wrap {
+		 width: 50%;
+	}
+}
+ @media screen and (min-width: 750px) {
+	 .reviews-widget-font-size-large:not(.list) #grid .grid-item-wrap {
+		 width: 33.3333333333%;
+	}
+}
+ @media screen and (min-width: 1250px) {
+	 .reviews-widget-font-size-large:not(.list) #grid .grid-item-wrap {
+		 width: 25%;
+	}
+}
+ @media screen and (min-width: 1380px) {
+	 .reviews-widget-font-size-large:not(.list) #grid .grid-item-wrap {
+		 width: 20%;
+	}
+}
+ .reviews-widget-font-size-large .grid-item .title {
+	 font-size: 18px;
+	 line-height: 26px;
+}
+ .reviews-widget-font-size-large .grid-item .title span {
+	 font-size: 14px !important;
+	 line-height: 20px !important;
+}
+ .reviews-widget-font-size-large .grid-item .title svg {
+	 display: block;
+	 width: 14px !important;
+	 height: 14px !important;
+}
+ .reviews-widget-font-size-large .sample-img-label {
+	 padding: 6px;
+	 font-size: 16px;
+	 font-weight: 600;
+	 line-height: normal;
+}
+ .reviews-widget-font-size-large .sample-review-name-banner {
+	 font-size: 13px !important;
+	 font-weight: 400 !important;
+	 line-height: 20px !important;
+	 padding: 2px 6px !important;
+	 border-radius: 4px;
+	 opacity: 0.8;
+	 background: #000 !important;
+	 color: #fff !important;
+	 white-space: nowrap;
+}
+ .reviews-widget-font-size-large .grid-item .block.title {
+	 font-size: 18px;
+	 line-height: 26px;
+}
+ .reviews-widget-font-size-large .grid-item .block.title span {
+	 font-size: 14px !important;
+	 line-height: 20px !important;
+}
+ .reviews-widget-font-size-large .grid-item .block.title svg {
+	 display: block;
+	 width: 14px !important;
+	 height: 14px !important;
+}
+ .reviews-widget-font-size-large .grid-item .time {
+	 font-size: 13px;
+	 line-height: 20px;
+	 padding: 4px 0 0;
+}
+ .reviews-widget-font-size-large .grid-item .stars {
+	 padding: 12px 0 8px;
+	 height: unset;
+	 line-height: 0;
+}
+ .reviews-widget-font-size-large .grid-item .stars ul li {
+	 display: flex;
+}
+ .reviews-widget-font-size-large .grid-item .stars ul li svg {
+	 display: block;
+	 width: 14px !important;
+	 height: 14px !important;
+	 line-height: 0;
+}
+ .reviews-widget-font-size-large .main-text {
+	 font-size: 18px;
+	 line-height: 26px;
+}
+ .reviews-widget-font-size-large .grid-item .translation-disclaimer-text-container, .reviews-widget-font-size-large .grid-item .translation-disclaimer-text-container a {
+	 font-size: 13px;
+	 line-height: 20px;
+}
+ .reviews-widget-font-size-large #grid .item-reply .item-reply-title, .reviews-widget-font-size-large #grid .item-reply .item-reply-title strong {
+	 font-size: 18px;
+	 line-height: 26px;
+}
+ .reviews-widget-font-size-large .main-text.reply-text {
+	 font-size: 13px;
+	 line-height: 20px;
+}
+ .reviews-widget-font-size-large .product-box .name {
+	 font-size: 13px;
+	 line-height: 20px;
+}
+ .reviews-widget-font-size-large .grid-item .product-thumbnail-purchased-item {
+	 font-size: 13px;
+	 font-weight: 600;
+	 line-height: 20px;
+}
+ .reviews-widget-font-size-large .grid-item .product-thumbnail-product-name {
+	 font-size: 18px;
+	 font-weight: 400;
+	 line-height: 26px;
+}
+ .reviews-widget-font-size-large .grid-item .product-thumbnail-quote {
+	 font-size: 18px;
+	 font-weight: 400;
+	 line-height: 26px;
+	 text-decoration-line: underline;
+	 text-decoration-style: solid;
+	 text-decoration-skip-ink: none;
+	 text-decoration-thickness: auto;
+	 text-underline-offset: auto;
+	 text-underline-position: from-font;
+}
+ .reviews-widget-font-size-large .grid-item .incentivized-badge-container {
+	 font-size: 12px !important;
+}
+ .reviews-widget-font-size-large .grid-item .incentivized-badge-container > span {
+	 font-size: 12px !important;
+}
+ .reviews-widget-font-size-large .grid-item .incentivized-badge-container > svg {
+	 width: 14px !important;
+	 height: 14px !important;
+}
+ .load-more-button.preview-visible {
+	 display: initial !important;
+}
+ .load-more-button.load-more-button-size-small {
+	 padding: 5px 12px;
+	 font-size: 12px;
+	 font-style: normal;
+	 font-weight: 400;
+	 line-height: 20px;
+}
+ .load-more-button.load-more-button-size-medium {
+	 padding: 9px 14px;
+	 font-size: 14px;
+	 font-style: normal;
+	 font-weight: 400;
+	 line-height: 20px;
+}
+ .load-more-button.load-more-button-size-large {
+	 padding: 11px 16px;
+	 font-size: 16px;
+	 font-style: normal;
+	 font-weight: 400;
+	 line-height: 24px;
+}
+ </style><style>body, html { overflow:hidden; }
+body { visibility:hidden; }
+body.grid-active { visibility:visible; }
+#header { border-bottom:solid 1px #DEDEDE; margin:20px auto 7px; padding:0 7px 7px; position:relative; }
+.grid-item .stars { height:27px; }
+.grid-item .item-img .action { cursor:zoom-in; }
+.grid-item .item-img img { opacity: 1; }
+.grid-item:hover .item-img img { opacity:0.9; }
+.grid-item:hover { background:#E8E8E8; }
+.block.product-box { padding-bottom:10px; border-top:solid 1px #c3c3c3; cursor:pointer; min-height:70px }
+.block.product-box img { float:left; height: 50px;width: 50px;object-fit: contain;object-position: center; }
+.block.product-box .name.name-with-img { padding-left: 60px }
+.product-box .name { color: #000000; }
+.loox-inline-branding{display:inline-block;width:36px;height:11px;background-image:url('data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3My43IDI4LjM1Ij48ZGVmcz48c3R5bGU+LmNscy0xe2ZpbGw6IzE5MTkxOTt9PC9zdHlsZT48L2RlZnM+PHRpdGxlPkFydGJvYXJkIDM8L3RpdGxlPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTAsMjQuNTJWMy44OEgzLjM4VjIxLjQ3aDguMjNsMS41NiwzLjA1Wm01My4zNy0yLjc4YTEwLjg4LDEwLjg4LDAsMCwxLTE1LDAsOS40Miw5LjQyLDAsMCwxLTEuMTYtMS4zNWwtNi44Mi04LjU1LTIuNi0zdi4wNmwtLjEyLS4xM2E2Ljc5LDYuNzksMCwwLDAtNS4wOS0yLDYuNzksNi43OSwwLDAsMC01LjEsMiw3LjUyLDcuNTIsMCwwLDAtMiw1LjQyLDcuNTcsNy41NywwLDAsMCwyLDUuNDQsNi43Nyw2Ljc3LDAsMCwwLDUuMSwyLjA2YzUuNDQsMCw4LjItNS43Nyw4LjItNS43N2wyLjI1LDIuNjdzLTMuMjIsMy40Mi0zLDMuMjFhMTAuMzEsMTAuMzEsMCwwLDEtNy40NSwyLjk1LDEwLjM0LDEwLjM0LDAsMCwxLTcuNS0zLDEwLjEsMTAuMSwwLDAsMS0zLjA2LTcuNTdBMTAuMTQsMTAuMTQsMCwwLDEsMTUuMTEsNi42YTEwLjMzLDEwLjMzLDAsMCwxLDcuNS0zLDEwLjI2LDEwLjI2LDAsMCwxLDcuNDgsMywxMC42NCwxMC42NCwwLDAsMSwxLjI4LDEuNTJsOS40LDExLjU1YTcuMzEsNy4zMSwwLDAsMCw1LjEsMkE2LjgxLDYuODEsMCwwLDAsNTEsMTkuNjFhNy41Nyw3LjU3LDAsMCwwLDItNS40NCw3LjUyLDcuNTIsMCwwLDAtMi01LjQyLDYuNzksNi43OSwwLDAsMC01LjEtMiw2Ljc5LDYuNzksMCwwLDAtNS4wOSwybC0uMDUuMDZ2MGwtMywzLjY5LTItMi40OVMzNy44OCw3LjEsMzguMzksNi42YTEwLjMzLDEwLjMzLDAsMCwxLDcuNS0zQTEwLjMsMTAuMywwLDAsMSw1Ni40MiwxNC4xN2ExMC4xMywxMC4xMywwLDAsMS0zLjA1LDcuNTdabS0yMy4zMSwwLDAsMCwwLDBabTM3LjItNy41Niw2LjQxLDEwLjNoLTMuOEw2NS4yMSwxN2wtNC4zNyw3LjQ4SDU3bDYuNDItMTAuM0w1NywzLjg4aDMuOGw0LjY3LDcuNTJMNjkuOSwzLjg4aDMuOEw2Ny4yNiwxNC4yMloiLz48L3N2Zz4=');background-position:center center;background-repeat:no-repeat;background-size:cover;margin:0 0 0 2px;}
+.chevron::before { border-style: solid;border-width: 0.10em 0.10em 0 0;content: '';display: inline-block;height: 0.65em;position: relative;top: 0.50em;transform: rotate(-45deg);vertical-align: top;width: 0.65em; }
+@keyframes highlight-sweep {
+	from { background-position: 100% 0; }
+	to   { background-position:   0% 0; }
+}
+@keyframes highlight-sweep-rtl {
+	from { background-position: 0% 0; }
+	to   { background-position: 100% 0; }
+}
+
+mark.invisible-marker {
+	background-color: transparent;
+	color: inherit;
+	font-weight: 400;
+	font-style: normal;
+	text-decoration: none;
+	border-radius: 0;
+	position: relative;
+}
+.highlighted-text {
+	position: relative;
+	font-weight: 400; 
+	font-style: normal; 
+	border-radius: 0px;
+	padding: 0 4px;
+	white-space: pre-line;
+}
+.highlighted-text.is-animated {
+	background-image: 
+		linear-gradient(90deg, #091218 50%, #000000 50%),
+		linear-gradient(90deg, #FFF2D3 50%, #FFFFFF 50%);
+	background-repeat: no-repeat, no-repeat;
+	background-position: 100% 0, 100% 0;
+	background-size: 200% 100%, 200% 100%;
+	-webkit-background-clip: text, padding-box;
+	background-clip: text, padding-box;
+	color: transparent;
+	-webkit-text-fill-color: transparent;
+	animation: highlight-sweep 3.5s cubic-bezier(0.25, 1, 0.5, 1) 0.5s forwards;
+	text-decoration: none;
+	text-decoration-color: #091218;
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+
+.highlighted-text-static { 
+	color: #091218; 
+	font-weight: 400; 
+	font-style: normal; 
+	text-decoration: none;
+	border-radius: 0px;
+	background-color: #FFF2D3;
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+	white-space: pre-line;
+	padding: 0 2px;
+}
+.highlighted-text-static .emoji-char { color: initial !important; font-size: inherit; line-height: inherit; }
+.highlighted-text.is-animated .emoji-char {
+	-webkit-text-fill-color: initial !important;
+	-webkit-background-clip: initial !important;
+	background-clip: initial !important;
+	background-image: none !important;
+	color: initial !important;
+	font-size: inherit;
+	line-height: inherit;
+}
+
+@keyframes firefox-text-color-fade {
+	0% {
+		color: #000000;
+	}
+	100% {
+		color: #091218;
+	}
+}
+
+@supports (-moz-appearance: none) {
+	.highlighted-text.is-animated {
+		background-image: 
+			linear-gradient(90deg, #FFF2D3 50%, #FFFFFF 50%);				
+		background-repeat: no-repeat;
+		background-size: 200% 100%; 
+		background-clip: initial;
+		-webkit-background-clip: initial;
+		-webkit-text-fill-color: initial;
+		color: #000000;
+		background-color: #FFFFFF;
+
+		animation: 
+			highlight-sweep 3.5s cubic-bezier(0.25, 1, 0.5, 1) 0.5s forwards,
+			firefox-text-color-fade 3.5s linear 0.15s forwards;
+	}
+	.highlighted-text.is-animated .emoji-char { color: initial !important; }
+}
+
+.is-rtl .highlighted-text.is-animated {
+	background-image:
+		linear-gradient(270deg, #091218 50%, #000000 50%),
+		linear-gradient(270deg, #FFF2D3 50%, #FFFFFF 50%);
+	background-position: 0% 0, 0% 0;
+	animation-name: highlight-sweep-rtl;
+}
+@supports (-moz-appearance: none) {
+	.is-rtl .highlighted-text.is-animated {
+		background-image:
+			linear-gradient(270deg, #FFF2D3 50%, #FFFFFF 50%);
+		animation-name: highlight-sweep-rtl, firefox-text-color-fade;
+	}
+}
+</style><style>.star { color:#ED7700; }
+</style><style>#grid .grid-item { box-shadow: 0 0 3px rgba(0, 0, 0, 0.2); background: #fff; }
+#grid .grid-item:hover { background: #f8f8f8; }
+#grid .item-reply { background:inherit; border-top:solid 1px #e2e2e2; }
+#grid .block.product-box { border-top:solid 1px #e2e2e2; }
+</style><style>#grid .grid-item { border-radius: 8px}
+#grid .grid-item .incentivized-badge-container { border-radius: 8px}
+</style><style>.glow-stroke-effect {
+	animation: glowingBorderSmooth 1.5s cubic-bezier(0.87, 0, 0.13, 1);
+}
+
+@keyframes glowingBorderSmooth {
+	0% {
+		box-shadow: 0 0 0 #ED770000;
+	}
+	30% {
+		box-shadow: 0 0 0 2px #ED770080;
+	}
+	100% {
+		box-shadow: 0 0 0 #ED770000;
+	}
+}
+</style><style>@media (max-width:480px) {
+	#header .text-large { font-size: 19px; }
+	#header #write { font-size:16px; padding:4px 10px; }
+}
+</style><style>#header {display:flex;  justify-content: stretch; align-items: center; border-bottom:solid 0px;}
+#header #write { height:38px; }
+#header .summary { flex: 1; display: flex;}
+button.summary-content { background-color: unset; display: inline-flex; color: inherit; }
+.summary-content { cursor: pointer; display: inline-flex; align-items: center; flex-wrap:wrap; white-space: nowrap; overflow: hidden;}
+.summary-content.b { -webkit-user-select: none;-moz-user-select: none;-ms-user-select: none;user-select: none;}
+.empty-state-height {min-height:380px;}
+.summary-text span { margin-right:8px;font-size:16px;font-weight:400;overflow: hidden;text-overflow: ellipsis;}
+.summary-text {display: inline-flex; overflow: hidden;}
+#header.rtl .summary-text {direction: rtl; flex-direction: row-reverse;}
+nav.menu { margin-left:7px; }
+.lx-btn:hover { background:#282828; color:#000000;}
+#menu-btn:hover #menu-btn-path, #menu-btn:focus #menu-btn-path  {fill:#000000;}
+.menu-icon { background:none;padding:8px 6px 2px; width:37px;}
+.menu a { text-decoration: none;}
+.menu ul { list-style: none;}
+.menu li { display: flex; position: relative;	text-decoration: none; transition-duration: 0.5s;}
+.loox-dropdown {display:none;z-index:1;width:275px;margin-top:4px; right: 7px; text-align:left; position: absolute; float: left; padding: 20px 20px 8px; font-size: 14px; list-style: none; background-color: #fff;box-shadow: 0px 6px 14px -4px rgba(0,0,0,0.14); border-radius: 4px; -webkit-box-shadow: 0px 6px 14px -4px rgba(0,0,0,0.14); animation: growOut .2s ease-in-out forwards;transform-origin: 100% 0px;}
+.loox-dropdown button {display: flex;align-items: center;justify-content: space-between;cursor: pointer;background: none;width: 100%;padding-bottom: 20px; color: #000000;}
+.shown { visibility: visible; opacity: 1; display: block; z-index:1;}
+.btn { display: inline-block; padding: 6px 12px; cursor:pointer; }
+.hr {border-top: 1px solid #E8E8E8;padding-top: 20px;}
+.header-btn {font-size:16px;border: 1px solid #E8E8E8;border-radius: 4px;height:40px !important;cursor: pointer;color:#000000}
+.lx-btn {border: 1px solid #E8E8E8;}
+.header-btn:hover, .lx-btn:hover {background: #E8E8E8;color:#000000;}
+.header-btn:focus, .lx-btn:focus {color:#000000;}
+.header-chevron {background:none;}
+.header-chevron:focus {outline: 2px solid black;}
+.header-chevron.dialog-open:focus, .header-chevron:active {outline: none;}
+.header-btn:focus, .lx-btn:focus {outline: 0;background: #E8E8E8;}
+.loox-dropdown li button .sorting-option, .menu li a {cursor:pointer;font-weight: 400;font-size: 14px;margin-bottom:4px;}
+.loox-dropdown li .sorting-title {font-weight: 600;font-size: 18px;margin-bottom: 20px;}
+.loox-dropdown li {font-size:14px;font-weight:400;justify-content: space-between;}
+.loox-dropdown li span {visibility: hidden;}
+.chosen-option {visibility: visible !important;}
+.stars, .summary-text, .summary-text svg {cursor:pointer;}
+.reviews-dist {left:6px;top:40px;width:403px;padding:20px 20px 24px 20px;animation: growOut .2s ease-in-out forwards;transform-origin: top center;box-shadow: 0px 6px 14px -4px rgba(0,0,0,0.14)}
+.reviews-dist.no-animation { animation: unset; }
+.review-dist-content { animation: fadeContent 350ms ease-in-out forwards }
+.close-dialog-animation { animation: dissolveAnimation 20ms ease-in-out forwards;transform-origin: top center; }
+
+@keyframes progressBarGrowAnimation {0% {width: 0;} 100% {opacity: 1;}}
+@keyframes fadeContent {0% {opacity: 0;}100% {opacity: 1;}}
+@keyframes growOut {0% {opacity: 0;transform: scale(0.7) translateY(-20px);}100% {opacity: 1;transform: scale(1);}}
+@keyframes mobileGrowOut {0% {opacity: 0;max-height: 0px;margin: 0px auto;}100% {opacity: 1;max-height: 500px;margin: 20px auto 24px auto;}}
+@keyframes dissolveAnimation {0% {opacity: 0;}100% {opacity: 0;}}
+@keyframes mobileShrinkAnimation {0% {max-height: 500px;opacity: 1;margin: 20px auto 24px auto;}100% {max-height: 0px;opacity: 0;margin: 0px auto;}}
+
+.chevron-hide {display:none;}
+.reviews-dist span {display: flex;align-items: center;font-size:40px;font-weight:600;margin: 0 auto;width:100px;}
+.progress-section table {width:100%;text-align: center;}
+.progress-section table tr {height: 30px;}
+.reviews-num {text-align:left;font-size:14px;max-width: 100%;white-space: nowrap;}
+.each-progress {display:flex;align-items: center;margin-bottom:5px;}
+.each-progress span {width:20px;font-size:14px;}
+.loox-progress {width:100%;height:10px;border-radius: 2px;background: rgba(0, 0, 0, 0.04);}
+.loox-progress-value {background: #7B7B7B;border-radius: 2px;height:10px; animation: progressBarGrowAnimation .6s ease forwards}
+.branding {text-align:right;font-weight:400;font-size:12px;display: flex;justify-content: flex-end;align-items: center;color:#999999 !important;margin-bottom:5px;}
+.widget-header-actions {display: flex; flex-grow: 0; flex-shrink: 0;}
+
+.expanded-widget-header .summary-content {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-width: fit-content;
+}
+
+.expanded-widget-header .expanded-summary-avg {
+	display: flex;
+	align-items: center;
+	font-weight: 600;
+}
+
+.expanded-widget-header .expanded-summary-avg i {
+	display: flex;
+	line-height: 1;
+}
+
+.expanded-summary-count span {
+	font-size: 22px;
+	line-height: 32px;
+	margin: 0;
+}
+
+.expanded-widget-header .expanded-summary-count {
+	margin-top: 20px;
+	font-weight: 400;
+}
+
+.expanded-widget-header .stars,
+.expanded-widget-header .summary-text,
+.expanded-widget-header .summary-content,
+.expanded-widget-header .summary-text svg {
+	cursor: default;
+}
+
+.expanded-widget-header .summary-content {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+.expanded-widget-header .reviews-dist {
+	max-width: 403px;
+	width: 100%;
+}
+
+.expanded-widget-header .expanded-summary-avg span {
+	font-size: 45px;
+	line-height: 1;
+	/* without overflow: visible, some fonts get cut-off at the top */
+	overflow: visible;
+	margin: 0;
+	margin-inline-start: 12px;
+}
+
+.expanded-widget-header table {
+	width: initial;
+	top: 0;
+	left: 0;
+}
+
+.expanded-widget-header .reviews-dist {
+	padding: 0;
+	box-shadow: none;
+	margin-inline-start: 43px;
+}
+
+.compact-widget-header .summary-content {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+#header.is-compact {
+	display: flex;
+	flex-direction: column;
+	width:100%;
+}
+
+#header.is-compact .summary {
+	display: flex;
+	flex-direction: column;
+	max-width: 340px;
+	width: 100%;
+}
+
+#header.is-compact .wrapper {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	min-width: 340px;
+}
+
+#header.expanded-widget-header.only-sort-button .wrapper {
+	width: 100%;
+}
+
+#header.is-compact .reviews-dist {
+	animation: none;
+	margin-inline-start: 0;
+	margin-block-start: 25px;
+	max-width: initial;
+}
+
+#header.is-compact #write {
+	margin-top: 0;
+	flex-grow: 1;
+}
+
+#header.is-compact .widget-header-actions {
+	margin-block-start: 25px
+}
+
+#header .menu {
+	position: relative;
+}
+
+#header.is-compact .menu {
+	order: 0;
+}
+
+#header.expanded-widget-header.is-compact .widget-header-actions {
+	width: 100%;
+	justify-content: flex-end;
+}
+
+#header.expanded-widget-header.no-buttons .widget-header-actions {
+	display: none;
+}
+
+#header.expanded-widget-header.is-compact .summary,
+#header.expanded-widget-header.no-buttons .summary {
+	flex-grow: 0;
+}
+
+#header.expanded-widget-header.is-compact,
+#header.expanded-widget-header.no-buttons {
+	justify-content: center;
+}
+
+.only-mobile {
+	display: none;
+}
+
+@media (max-width:600px) {
+	#header{flex-wrap:wrap;}
+	.reviews-dist{margin:0px auto;position:static;border:0px;box-shadow:unset;padding:0px;animation:mobileGrowOut 300ms ease-in-out forwards;}
+	.summary{order:1;flex-grow:1;min-width:80%;}
+	.menu{order:2;}
+	.loox-dropdown.reviews-dist{order:3 }
+	.close-dialog-animation{animation:mobileShrinkAnimation 200ms ease-in-out forwards;}
+	#write{flex-grow:1;order:4;width:100%;font-size:16px;margin-top:8px;}
+	.only-mobile { display: block; }
+	#header.expanded-widget-header.is-compact .widget-header-actions { justify-content: flex-start; }
+
+	#header.expanded-widget-header .wrapper,
+	#header.expanded-widget-header {
+		display: flex;
+		flex-direction: column-reverse;
+		min-width: 100%;
+	}
+
+	#header.expanded-widget-header.is-compact .summary,
+	#header.expanded-widget-header .summary {
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+	}
+
+	#header.expanded-widget-header .reviews-dist { animation: none; margin-inline-start: 0; margin-block-start: 25px; max-width: none; }
+	#header.expanded-widget-header #write { margin-top: 0 }
+	#header.expanded-widget-header .widget-header-actions { flex-direction: row-reverse; margin-block-start: 25px }
+	#header.expanded-widget-header .menu { order: 0; }
+	#header.expanded-widget-header .widget-header-actions { width: 100% }
+}
+</style><style>.summary-content { cursor: auto; }
+.summary-content .stars, .summary-text, .summary-text svg { cursor: auto; }
+</style><style>.header-btn, #loadMore { border-radius: 8px}
+</style><style>#menu-icon-svg:hover path, .menu-icon:hover path  {fill:black;}
+#menu-btn:hover #menu-btn-path  {fill:black;}
+.header-btn:hover, .lx-btn:hover { color:black; }
+a, a:visited { color:black; }</style><style>#grid .grid-item .item-reply { 
+	color: #73777B;
+}
+</style><style>@media (min-width:1150px) { #grid .grid-item-wrap { width:20%; } }
+@media (min-width:1380px) { #grid.grid-col-6 .grid-item-wrap { width:16.6666666666667%; } }
+</style><style>html,body{visibility:visible !important;opacity:1 !important} body{margin:0}</style></head><body class="grid-active"><svg xmlns="http://www.w3.org/2000/svg" style="display: none" id="loox-rating-icon-svg-store">
+	<defs></defs>
+	<symbol id="looxicons-rating-icon-fill" viewBox="0 0 24 24" fill="currentcolor">
+		<path d="M24 9.425c0 .212-.125.443-.375.693l-5.236 5.105 1.24 7.212c.01.067.015.164.015.289a.85.85 0 0 1-.151.511.51.51 0 0 1-.44.21c-.183 0-.375-.058-.577-.174L12 19.869l-6.476 3.404c-.212.115-.404.173-.577.173-.202 0-.353-.07-.454-.21a.85.85 0 0 1-.152-.511c0-.058.01-.154.03-.289l1.24-7.211-5.25-5.106C.12 9.858 0 9.628 0 9.425c0-.355.27-.577.808-.663l7.24-1.053 3.245-6.562c.183-.395.418-.592.707-.592s.524.197.707.592l3.245 6.562 7.24 1.053c.539.086.808.308.808.663Z"></path>
+	</symbol>
+	<symbol id="looxicons-rating-icon-line" viewBox="0 0 24 24" fill="currentcolor">
+		<path d="m16.399 14.574 4.413-4.283-6.086-.894L12 3.887l-2.726 5.51-6.086.894L7.6 14.574l-1.053 6.072L12 17.776l5.438 2.87-1.039-6.072ZM24 9.425c0 .212-.125.443-.375.693l-5.236 5.105 1.24 7.212c.01.067.015.164.015.289 0 .48-.197.72-.591.72-.183 0-.375-.057-.577-.172L12 19.867l-6.476 3.404c-.212.115-.404.173-.577.173-.202 0-.353-.07-.454-.21a.85.85 0 0 1-.152-.511c0-.058.01-.154.03-.289l1.24-7.211-5.25-5.106C.12 9.858 0 9.628 0 9.425c0-.355.27-.577.808-.663l7.24-1.053 3.245-6.562c.183-.395.418-.592.707-.592s.524.197.707.592l3.245 6.562 7.24 1.053c.539.086.808.308.808.663Z"></path>
+	</symbol>
+	<defs>
+		<style>
+			.lx-icon-fill {
+				--lx-fill-width: calc(100% - var(--lx-rating-percent, 0%));
+				clip-path: inset(0 var(--lx-fill-width, 0) 0 0);
+			}
+			.lx-icon-line {
+				clip-path: inset(0 0 0 var(--lx-rating-percent, 0%));
+			}
+			[data-lx-fill='empty'] {
+				--lx-rating-percent: 0%;
+			}
+			[data-lx-fill='half'] {
+				--lx-rating-percent: 50%;
+			}
+			[data-lx-fill='full'] {
+				--lx-rating-percent: 100%;
+			}
+		</style>
+
+		<g id="looxicons-rating-icon">
+			<use href="#looxicons-rating-icon-line" class="lx-icon-line"></use>
+			<use href="#looxicons-rating-icon-fill" class="lx-icon-fill"></use>
+		</g>
+	</defs>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none" id="loox-ic-verified-icon-svg-store">
+	<defs></defs>
+	<symbol id="loox-ic-verified-icon" viewBox="0 0 24 24" fill="currentcolor">
+		<path d="m10.6 16.6 7.05-7.05-1.4-1.4-5.65 5.65-2.85-2.85-1.4 1.4 4.25 4.25ZM12 22a9.738 9.738 0 0 1-3.9-.788 10.099 10.099 0 0 1-3.175-2.137c-.9-.9-1.612-1.958-2.137-3.175A9.738 9.738 0 0 1 2 12a9.74 9.74 0 0 1 .788-3.9 10.099 10.099 0 0 1 2.137-3.175c.9-.9 1.958-1.612 3.175-2.137A9.738 9.738 0 0 1 12 2a9.74 9.74 0 0 1 3.9.788 10.098 10.098 0 0 1 3.175 2.137c.9.9 1.613 1.958 2.137 3.175A9.738 9.738 0 0 1 22 12a9.738 9.738 0 0 1-.788 3.9 10.098 10.098 0 0 1-2.137 3.175c-.9.9-1.958 1.613-3.175 2.137A9.738 9.738 0 0 1 12 22Z"></path>
+	</symbol>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none" id="loox-ic-coupon-3-svg-store">
+	<defs></defs>
+	<symbol id="loox-ic-coupon-3" viewBox="0 0 24 24" fill="currentcolor">
+		<path d="M11.21 14.127a1.24 1.24 0 0 1 2.114.876 1.24 1.24 0 0 1-2.112.875 1.24 1.24 0 0 1-.001-1.75ZM8.294 11.21a1.24 1.24 0 0 1 2.113.876 1.239 1.239 0 0 1-2.112.875 1.24 1.24 0 0 1 0-1.75Z"></path>
+		<path fill-rule="evenodd" d="m2.167 11.501.001.001L12.671 1a.828.828 0 0 1 1.167 0l3.21 3.21a2.063 2.063 0 0 0 2.916 2.916l3.208 3.208a.826.826 0 0 1 0 1.167L12.086 22.586a.828.828 0 0 1-1.169 0l-3.208-3.21a2.063 2.063 0 1 0-2.917-2.916l-3.208-3.21a.825.825 0 0 1 0-1.166l.583-.584Zm2.899 2.897a3.713 3.713 0 0 1 4.704 4.706l1.148 1.148.585.584 2.383-2.383a1.239 1.239 0 0 1 1.65-1.65l5.886-5.886-1.732-1.731a3.715 3.715 0 0 1-4.704-4.705L13.255 2.75 7.369 8.635a1.24 1.24 0 0 1-.24 1.41 1.24 1.24 0 0 1-1.41.24L3.336 12.67l1.73 1.73Z" clip-rule="evenodd"></path>
+		<path stroke="#000" stroke-width=".2" d="M11.21 14.127a1.24 1.24 0 0 1 2.114.876 1.24 1.24 0 0 1-2.112.875 1.24 1.24 0 0 1-.001-1.75ZM8.294 11.21a1.24 1.24 0 0 1 2.113.876 1.239 1.239 0 0 1-2.112.875 1.24 1.24 0 0 1 0-1.75Z"></path>
+		<path fill-rule="evenodd" stroke="#000" stroke-width=".2" d="m2.167 11.501.001.001L12.671 1a.828.828 0 0 1 1.167 0l3.21 3.21a2.063 2.063 0 0 0 2.916 2.916l3.208 3.208a.826.826 0 0 1 0 1.167L12.086 22.586a.828.828 0 0 1-1.169 0l-3.208-3.21a2.063 2.063 0 1 0-2.917-2.916l-3.208-3.21a.825.825 0 0 1 0-1.166l.583-.584Zm2.899 2.897a3.713 3.713 0 0 1 4.704 4.706l1.148 1.148.585.584 2.383-2.383a1.239 1.239 0 0 1 1.65-1.65l5.886-5.886-1.732-1.731a3.715 3.715 0 0 1-4.704-4.705L13.255 2.75 7.369 8.635a1.24 1.24 0 0 1-.24 1.41 1.24 1.24 0 0 1-1.41.24L3.336 12.67l1.73 1.73Z" clip-rule="evenodd"></path>
+	</symbol>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none" id="loox-ic-gift-2-svg-store">
+	<defs></defs>
+	<symbol id="loox-ic-gift-2" viewBox="0 0 24 24" fill="currentcolor">
+		<path fill-rule="evenodd" d="M14.706 1.92c.695-.357 1.453-.504 2.184-.322.762.189 1.438.728 1.864 1.58.464.929.397 1.85.055 2.586A3.72 3.72 0 0 1 17.839 7H21a1 1 0 0 1 1 1v4a1.002 1.002 0 0 1-1 1h-1v8a1.002 1.002 0 0 1-1 1H5a1.002 1.002 0 0 1-1-1v-8H3a1.002 1.002 0 0 1-1-1V8a1.003 1.003 0 0 1 1-1h2.74a3.719 3.719 0 0 1-.969-1.236c-.342-.736-.409-1.657.055-2.585.427-.853 1.102-1.392 1.864-1.581.73-.182 1.49-.035 2.184.323 1.079.556 2.125 1.677 2.916 3.31.791-1.633 1.837-2.754 2.916-3.31ZM6 20h12v-7H6v7Zm-2-9h16V9H4v2Zm3.979-7.215c-.481-.247-.873-.279-1.135-.214-.23.057-.39.19-.51.429-.082.164-.11.352.023.639.148.318.476.686 1 1.012.753.47 1.783.77 2.875.764-.664-1.388-1.506-2.245-2.253-2.63Zm8.757-.214c-.262-.065-.654-.033-1.134.214-.748.385-1.59 1.242-2.254 2.63 1.092.006 2.122-.294 2.876-.764.523-.326.85-.694.999-1.012.133-.287.105-.475.023-.64-.12-.238-.28-.37-.51-.428Z" clip-rule="evenodd"></path>
+	</symbol>
+</svg>
+<div style="" class="grid-wrap reviews-widget-font-size-old"><style>.sample-notification {
+	display: flex;
+	border-radius: 24px;
+	align-items: center;
+	padding: 2px 8px 2px 4px;
+	box-shadow: 0 0 3px rgba(0, 0, 0, .2);
+	width: fit-content;
+	margin: 4px auto 0 auto;
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.sample-notification-close-btn {
+	all: unset;
+	cursor: pointer;
+	-webkit-appearance: none;
+	display: contents;
+}</style><div id="header" class="minimal-header"><div class="summary"><button data-panel="dist" aria-expanded="false" class="summary-content b"><span data-testid="rating-summary-avg" style="margin-right: 10px; display:inline-flex; align-items: center;" aria-label="平均評価：5点満点中4.8" role="figure" class="stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star text-large" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star text-large" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star text-large" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star text-large" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star text-large" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></span><div data-testid="rating-summary-count" class="summary-text"><span></span></div></button></div></div><div style="text-align:center;font-size:16px;display:none;" class="bk-text">最初の&nbsp;<a id="bethefirst" style="font-size:16px;text-decoration:underline;cursor:pointer;" tabindex="0" class="bk-text">レビューを書く</a></div><div id="grid" data-sample="false" class="grid-col-6" style="position: relative; height: 2258.55px;"><div style="position: absolute; left: 0px; top: 0px;" data-id="xlS4pAnsc" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-xlS4pAnsc-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-TcExwunV3.jpg?v=1788534646" alt="フローリングに敷いたトイレパッドを見せるお客様。" data-img-ratio="1.33" style="background:rgb(56, 40, 24);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-xlS4pAnsc-title" class="block title">彩 A.<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-xlS4pAnsc-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-xlS4pAnsc-text" class="pre-wrap main-text">留守中は毎回使ってくれます</div></div><div style="padding-top: 0" class="block"><style>.incentivized-badge-container {display: flex; gap: 4px; width: fit-content; background-color: #F0F1F1; padding: 2px 8px; margin-top: 8px; border-radius: 8px;}
+</style></div></div></div></div></div><div style="position: absolute; left: 248px; top: 0px;" data-id="ll5frIHPCO" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-ll5frIHPCO-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-EsbnNsn7f.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(152, 152, 136);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-ll5frIHPCO-title" class="block title">圭子<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-ll5frIHPCO-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-ll5frIHPCO-text" class="pre-wrap main-text">誰も連れて行かないのに、うちの犬はパッドを使いました</div></div></div></div></div></div><div style="position: absolute; left: 496px; top: 0px;" data-id="r2kwBBwfrUr" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-r2kwBBwfrUr-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-rTZ-7Y6_Vd.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(24, 24, 24);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div><span data-testid="review-r2kwBBwfrUr-multi-photo-badge" class="multi-photo-badge"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="m3.122 11.13 1.455-1.455 4.002 4.002 2.547-2.547 2.183 2.183V6.69H3.122v4.439Zm-.728-5.894h11.642a.727.727 0 0 1 .728.728v11.642a.727.727 0 0 1-.728.727H2.394a.727.727 0 0 1-.727-.727V5.964a.728.728 0 0 1 .727-.728Zm8.368 5.093a1.091 1.091 0 1 1 0-2.182 1.091 1.091 0 0 1 0 2.182Z"></path><path d="m15.492 9.364 1.17 1.43.658-6.59L7.184 3.192l-.132 1.317H5.59l.219-2.186a.728.728 0 0 1 .796-.652l11.584 1.16a.728.728 0 0 1 .652.796L17.682 15.21a.728.728 0 0 1-.796.651l-1.394-.139V9.364Z"></path></svg>+1</span></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-r2kwBBwfrUr-title" class="block title">真理子<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-r2kwBBwfrUr-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-r2kwBBwfrUr-text" class="pre-wrap main-text">パッドの品質も配送もよかった。うちの子犬たちはパッドを使っています。</div></div></div></div></div></div><div style="position: absolute; left: 744px; top: 0px;" data-id="RQYsT1danDp" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-RQYsT1danDp-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-fe68ToIoJd.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(200, 200, 184);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div><span data-testid="review-RQYsT1danDp-multi-photo-badge" class="multi-photo-badge"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="m3.122 11.13 1.455-1.455 4.002 4.002 2.547-2.547 2.183 2.183V6.69H3.122v4.439Zm-.728-5.894h11.642a.727.727 0 0 1 .728.728v11.642a.727.727 0 0 1-.728.727H2.394a.727.727 0 0 1-.727-.727V5.964a.728.728 0 0 1 .727-.728Zm8.368 5.093a1.091 1.091 0 1 1 0-2.182 1.091 1.091 0 0 1 0 2.182Z"></path><path d="m15.492 9.364 1.17 1.43.658-6.59L7.184 3.192l-.132 1.317H5.59l.219-2.186a.728.728 0 0 1 .796-.652l11.584 1.16a.728.728 0 0 1 .652.796L17.682 15.21a.728.728 0 0 1-.796.651l-1.394-.139V9.364Z"></path></svg>+1</span></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-RQYsT1danDp-title" class="block title">美紀<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-RQYsT1danDp-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-RQYsT1danDp-text" aria-label="ワンドライ大好き。かなりの節約になっていて、うちの子たちはまっすぐパッドに向かって使います。犬を引き寄せる下の層の香りを変えないように、専用の洗濯シートで洗っています。本当に効きます！！！" role="img" aria-roledescription="selectable text" class="pre-wrap main-text">ワンドライ大好き。かなりの節約になっていて、うちの子たちはまっすぐパッドに向かって使います。犬を引き寄せる下の層の香りを変えないように、専用の洗濯シートで洗っていますが、 <mark class="main-text highlighted-text is-animated" data-animated="true">本当に効きます！！！</mark></div></div></div></div></div></div><div style="position: absolute; left: 992px; top: 0px;" data-id="trZVMBnp8n" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-trZVMBnp8n-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-AkkfaWrAYR.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(88, 72, 56);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-trZVMBnp8n-title" class="block title">真由美<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-trZVMBnp8n-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-trZVMBnp8n-text" aria-label="とても信頼できる会社です。パッドは1年以上使っていますが、まだ新品同様。専用の洗剤で定期的に洗って、いつも干して乾かしています。使い捨てを買わなくてよくなり、かなりの節約になりました" role="img" aria-roledescription="selectable text" class="pre-wrap main-text">とても信頼できる会社です。パッドは1年以上使っていますが、まだ新品同様。専用の洗剤で定期的に洗って、いつも干して乾かしています。 <mark class="main-text highlighted-text is-animated" data-animated="true">使い捨てを買わなくてよくなり、かなりの節約になりました</mark></div></div></div></div></div></div><div style="position: absolute; left: 0px; top: 443.062px;" data-id="cCUmwNqZ11j" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-cCUmwNqZ11j-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-qJgTi-h2Dby.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(152, 136, 120);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-cCUmwNqZ11j-title" class="block title">千恵<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-cCUmwNqZ11j-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-cCUmwNqZ11j-text" aria-label="狭いリビングでも、ワンドライはかわいく見えます。うちのパピヨンの子犬もしっかり引き寄せてくれます。会社の言うとおりの働きをしてくれます。" role="img" aria-roledescription="selectable text" class="pre-wrap main-text">狭いリビングでも、ワンドライはかわいく見えます。 <mark class="main-text highlighted-text is-animated" data-animated="true">うちのパピヨンの子犬もしっかり引き寄せてくれます。</mark> 会社の言うとおりの働きをしてくれます。</div></div></div></div></div></div><div style="position: absolute; left: 248px; top: 443.062px;" data-id="WrW4DMGFDjX" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-WrW4DMGFDjX-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 178%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-PkMYH1qNW.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.78" style="background:rgb(120, 104, 104);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div><span data-testid="review-WrW4DMGFDjX-multi-photo-badge" class="multi-photo-badge"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="m3.122 11.13 1.455-1.455 4.002 4.002 2.547-2.547 2.183 2.183V6.69H3.122v4.439Zm-.728-5.894h11.642a.727.727 0 0 1 .728.728v11.642a.727.727 0 0 1-.728.727H2.394a.727.727 0 0 1-.727-.727V5.964a.728.728 0 0 1 .727-.728Zm8.368 5.093a1.091 1.091 0 1 1 0-2.182 1.091 1.091 0 0 1 0 2.182Z"></path><path d="m15.492 9.364 1.17 1.43.658-6.59L7.184 3.192l-.132 1.317H5.59l.219-2.186a.728.728 0 0 1 .796-.652l11.584 1.16a.728.728 0 0 1 .652.796L17.682 15.21a.728.728 0 0 1-.796.651l-1.394-.139V9.364Z"></path></svg>+1</span></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-WrW4DMGFDjX-title" class="block title">弘子<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-WrW4DMGFDjX-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-WrW4DMGFDjX-text" class="pre-wrap main-text">うちの犬たちは本当にパッドを使います！！繰り返し使えるのが大好き！！洗い方の説明どおりにするだけ！！</div></div></div></div></div></div><div style="position: absolute; left: 496px; top: 462.062px;" data-id="ti_5FeVOGr" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-ti_5FeVOGr-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-W1SSGsn69f.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(88, 72, 56);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-ti_5FeVOGr-title" class="block title">純子<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-ti_5FeVOGr-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-ti_5FeVOGr-text" aria-label="新しく迎えた子犬は、本能的にパッドの使い方が分かっていました！夜のあとや仕事から帰ったときに交換できるように、何枚か買いました。絶対におすすめします！" role="img" aria-roledescription="selectable text" class="pre-wrap main-text"><mark class="main-text highlighted-text is-animated" data-animated="true">新しく迎えた子犬は、本能的にパッドの使い方が分かっていました！</mark> 夜のあとや仕事から帰ったときに交換できるように、何枚か買いました。絶対におすすめします！</div></div></div></div></div></div><div style="position: absolute; left: 744px; top: 576.062px;" data-id="qaOY59Yx-0_" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-qaOY59Yx-0_-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-O7nOaQvGgJ.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(136, 136, 136);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div><span data-testid="review-qaOY59Yx-0_-multi-photo-badge" class="multi-photo-badge"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="m3.122 11.13 1.455-1.455 4.002 4.002 2.547-2.547 2.183 2.183V6.69H3.122v4.439Zm-.728-5.894h11.642a.727.727 0 0 1 .728.728v11.642a.727.727 0 0 1-.728.727H2.394a.727.727 0 0 1-.727-.727V5.964a.728.728 0 0 1 .727-.728Zm8.368 5.093a1.091 1.091 0 1 1 0-2.182 1.091 1.091 0 0 1 0 2.182Z"></path><path d="m15.492 9.364 1.17 1.43.658-6.59L7.184 3.192l-.132 1.317H5.59l.219-2.186a.728.728 0 0 1 .796-.652l11.584 1.16a.728.728 0 0 1 .652.796L17.682 15.21a.728.728 0 0 1-.796.651l-1.394-.139V9.364Z"></path></svg>+1</span></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-qaOY59Yx-0_-title" class="block title">節子<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-qaOY59Yx-0_-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-qaOY59Yx-0_-text" class="pre-wrap main-text">パッドはしっかりした作りです。うちの子犬はまっすぐ向かいました！よく洗えて、乾燥機でもよく乾きます。いい買い物でした。</div></div></div></div></div></div><div style="position: absolute; left: 992px; top: 576.062px;" data-id="u3mtigvh_qR" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-u3mtigvh_qR-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-33-5nEec9y.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(8, 8, 8);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div><span data-testid="review-u3mtigvh_qR-multi-photo-badge" class="multi-photo-badge"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="m3.122 11.13 1.455-1.455 4.002 4.002 2.547-2.547 2.183 2.183V6.69H3.122v4.439Zm-.728-5.894h11.642a.727.727 0 0 1 .728.728v11.642a.727.727 0 0 1-.728.727H2.394a.727.727 0 0 1-.727-.727V5.964a.728.728 0 0 1 .727-.728Zm8.368 5.093a1.091 1.091 0 1 1 0-2.182 1.091 1.091 0 0 1 0 2.182Z"></path><path d="m15.492 9.364 1.17 1.43.658-6.59L7.184 3.192l-.132 1.317H5.59l.219-2.186a.728.728 0 0 1 .796-.652l11.584 1.16a.728.728 0 0 1 .652.796L17.682 15.21a.728.728 0 0 1-.796.651l-1.394-.139V9.364Z"></path></svg>+2</span></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-u3mtigvh_qR-title" class="block title">照美<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-u3mtigvh_qR-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-u3mtigvh_qR-text" class="pre-wrap main-text">最高の買い物…リビングに子犬が9匹いてもニオイを吸ってくれる…洗うのも簡単…</div></div></div></div></div></div><div style="position: absolute; left: 0px; top: 962.124px;" data-id="GpWn4ZP9iq" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-GpWn4ZP9iq-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-P7iXH47dH.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(24, 24, 24);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-GpWn4ZP9iq-title" class="block title">絵美<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-GpWn4ZP9iq-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-GpWn4ZP9iq-text" class="pre-wrap main-text">むぎは床ではなくパッドを使います。掃除が楽になりました</div></div></div></div></div></div><div style="position: absolute; left: 496px; top: 1000.12px;" data-id="Nyb6tcX4dQ" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-Nyb6tcX4dQ-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-HQ0Vh_Ai99o.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(168, 168, 168);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-Nyb6tcX4dQ-title" class="block title">洋子<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-Nyb6tcX4dQ-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-Nyb6tcX4dQ-text" aria-label="配送は早く、パッドはとてもよく効きます。新しい子犬と大きめの犬がいて、遠出するときにこのパッドを敷いておくと、帰宅しても汚れた紙パッドだらけの家ではありません。このパッドは本当に仕事をしてくれて、小さな子犬もここがトイレだとすぐに分かりました" role="img" aria-roledescription="selectable text" class="pre-wrap main-text">配送は早く、パッドはとてもよく効きます。新しい子犬と大きめの犬がいて、遠出するときにこのパッドを敷いておくと、帰宅しても汚れた紙パッドだらけの家ではありません。 <mark class="main-text highlighted-text is-animated" data-animated="true">このパッドは本当に仕事をしてくれて、小さな子犬もここがトイレだとすぐに分かりました</mark></div></div></div></div></div></div><div style="position: absolute; left: 248px; top: 1048.42px;" data-id="UZhqH0JLFa" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-UZhqH0JLFa-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-KJMbZFAH5.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(216, 200, 184);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-UZhqH0JLFa-title" class="block title">大輔<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-UZhqH0JLFa-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-UZhqH0JLFa-text" class="pre-wrap main-text">品質のいい商品。吸水力が高くて、柄も素敵。</div></div></div></div></div></div><div style="position: absolute; left: 992px; top: 1057.12px;" data-id="wUBU_n_GcpD" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-wUBU_n_GcpD-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-G5qTZUuf0.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(152, 152, 168);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-wUBU_n_GcpD-title" class="block title">修<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-wUBU_n_GcpD-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-wUBU_n_GcpD-text" aria-label="想像以上にいいです。子犬は驚くほど短期間で自分から使い始めて、今も安定して使っています。よく洗えて、おしっこは文字どおり消えます。さらに4枚と、おすすめの洗剤を注文しました。札幌より、大満足！" role="img" aria-roledescription="selectable text" class="pre-wrap main-text">想像以上にいいです。子犬は驚くほど短期間で自分から使い始めて、今も安定して使っています。 <mark class="main-text highlighted-text is-animated" data-animated="true">よく洗えて、おしっこは文字どおり消えます。</mark> さらに4枚と、おすすめの洗剤を注文しました。札幌より、大満足！</div></div></div></div></div></div><div style="position: absolute; left: 744px; top: 1076.12px;" data-id="Gzvq3uC1jlA" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-Gzvq3uC1jlA-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-7rVaoQtWZDQ.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(136, 120, 120);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-Gzvq3uC1jlA-title" class="block title">浩二<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-Gzvq3uC1jlA-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-Gzvq3uC1jlA-text" aria-label="パッドの配送はスムーズで、「3枚買うと3枚無料」はとてもお得でした。実際に使ってみると、広告どおりの性能。とてもよく効いて、床を守るのに最高です。" role="img" aria-roledescription="selectable text" class="pre-wrap main-text">パッドの配送はスムーズで、「3枚買うと3枚無料」はとてもお得でした。実際に使ってみると、広告どおりの性能。 <mark class="main-text highlighted-text is-animated" data-animated="true">とてもよく効いて、床を守るのに最高です。</mark></div></div></div></div></div></div><div style="position: absolute; left: 0px; top: 1405.19px;" data-id="KdBZ7RzdidJ" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-KdBZ7RzdidJ-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 78%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-9h7sW7msXb.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="0.78" style="background:rgb(152, 136, 136);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-KdBZ7RzdidJ-title" class="block title">理沙<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-KdBZ7RzdidJ-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-KdBZ7RzdidJ-text" class="pre-wrap main-text">この会社は素晴らしく、とても親切で、質問や不安にいつも応えてくれます。この会社で買うことを、絶対におすすめします。パッドは最高です</div></div></div></div></div></div><div style="position: absolute; left: 248px; top: 1491.48px;" data-id="zH9UVzNMy" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-zH9UVzNMy-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-APslzAdXI.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(184, 184, 184);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-zH9UVzNMy-title" class="block title">久美子<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-zH9UVzNMy-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-zH9UVzNMy-text" class="pre-wrap main-text">うちのシーズー3匹にぴったりのサイズで、完璧に使えています。とても満足！本当に、また買います！！</div></div></div></div></div></div><div style="position: absolute; left: 496px; top: 1633.19px;" data-id="KVkxkKIezUd" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-KVkxkKIezUd-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-nwvhFAl6ci.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(136, 120, 88);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-KVkxkKIezUd-title" class="block title">栄子<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-KVkxkKIezUd-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-KVkxkKIezUd-text" class="pre-wrap main-text">見た目もとてもよくて、本当に気に入ったので、もっと買いたいです</div></div></div></div></div></div><div style="position: absolute; left: 992px; top: 1633.19px;" data-id="eyLTlOeu5aN" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-eyLTlOeu5aN-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 178%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-S6vTJVsPsbl.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.78" style="background:rgb(40, 40, 40);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-eyLTlOeu5aN-title" class="block title">幸子 K.<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-eyLTlOeu5aN-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-eyLTlOeu5aN-text" class="pre-wrap main-text">うちの犬たちにこのパッドを使い始めたばかりですが、すぐに使い始めました。このまま続いてくれますように。</div></div></div></div></div></div><div style="position: absolute; left: 744px; top: 1671.19px;" data-id="ckfSO6s8qwe" data-media-type="photo" class="grid-item-wrap has-img"><div tabindex="0" role="button" class="grid-item clearfix"><div style="position:relative;" data-testid="review-ckfSO6s8qwe-media" class="item-img box"><div class="image-aspect-ratio-wrapper"><div style="padding-bottom: 133%;" class="image-aspect-ratio"></div><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0742/1758/6823/files/wandry-loox-F572aTkTEL.jpg?v=1788534646" alt="ワンドライのお客様レビュー写真" data-img-ratio="1.33" style="background:rgb(216, 184, 152);" onerror="this.parentElement.removeChild(this)" onload="this.loaded = true;" class="action"></div></div><div class="main action"><div class="box"><div data-verified-notification="data-verified-notification" data-testid="review-ckfSO6s8qwe-title" class="block title">明美<span style="display: flex; align-items: center; gap: 4px" class="verified-badge-and-text"><svg viewBox="0 0 24 24" aria-label="購入者" role="img" class="loox-icon loox-verified-badge" style="width: 14px; height: 14px; vertical-align: middle; flex-shrink: 0; overflow: visible; undefined;"><use href="#loox-ic-verified-icon"></use></svg><span style="font-style: normal; font-weight: 400; font-size: 12px; line-height: 18px; white-space: nowrap;">購入者</span></span></div><div class="clearfix"></div><div data-testid="review-ckfSO6s8qwe-stars" class="block stars"><span style="display: inline-flex; margin: unset; padding: unset; text-indent: unset; list-style-type: none; gap: 2px;" aria-label="評価：星5" role="img"><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg><svg viewBox="0 0 24 24" data-lx-fill="full" role="presentation" aria-hidden="true" class="loox-icon star" style="display: block; width: 1em; height: 1em;"><use href="#looxicons-rating-icon"></use></svg></span></div><div class="block"><div data-testid="review-ckfSO6s8qwe-text" class="pre-wrap main-text">すぐに返信があって、発送を調整してくれました！ちなみに商品は品質がよく、うちの犬たちも気に入っているようです。</div></div></div></div></div></div></div><div style="text-align:center;padding:20px 0 10px;"><button id="loadMore" style="" data-url="h=1788447600000&amp;total=5772&amp;thumbnails=false&amp;language=en&amp;page=2" tabindex="0" data-testid="load-more-button" class="btn lx-btn lx-primary load-more-button load-more-button-size-undefined">レビューをもっと見る</button><div id="goTop" style="float:right;margin-right:8px;display:none;" class="btn lx-btn lx-primary"><span class="chevron top"></span></div></div><style>.badges-tooltip {
+	position: absolute;
+	width: 224px;
+	background-color: #091218;
+	border-radius: 8px;
+	padding: 8px 12px;
+	color: white;
+	font-size: 12px;
+}
+
+.badges-tooltip:after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	top: calc(100% - 7px);
+	transform: translateX(-50%) translateY(-2px);
+	width: 15px;
+	height: 14px;
+	background: #091218;
+	pointer-events: none;
+
+	/* make it a diamond to look like a triangle */
+	clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.badges-tooltip.lean-right:after {
+	transform: translateX(-102px) translateY(-2px);
+}
+
+.badges-tooltip.lean-left:after {
+	transform: translateX(82px) translateY(-2px);
+}
+</style><div id="badges-tooltip" role="tooltip" style="display: none" class="badges-tooltip"></div></div></body></html>
